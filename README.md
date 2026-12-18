@@ -1,0 +1,2 @@
+# rule
+OpencClash_rules
